@@ -1,13 +1,1 @@
-{
-  "type": "service_account",
-  "project_id": "meena-marriage",
-  "private_key_id": "5445001687b1233b1c0bac52be35e98f43fadab7",
-  "private_key": "-----BEGIN PRIVATE KEY-----\nMIIEvAIBADANBgkqhkiG9w0BAQEFAASCBKYwggSiAgEAAoIBAQC4TXQP17B8KJVu\nOWMAdPkbPW/p+2CVJdXJi+ONPynWQHvs55pImllBmwVMWZENeCH3yjVLZtwDXc2x\nihqJ/ix8FR97g2/sBGKXW8nDUQwFP+I2tlZvrLFjd9Xz2uTEEGZciLA93iROmvRQ\nnU71WwSJXr7bwRNBzUEYH4xN6tOeZU86eggcTeNJ018MKaCtzDOk4PGpJ2G0RCwG\nY8m7ZHksp2VIRWmFhoH+O5h48dSXIoRLku1yWBTkVPvMCFwKLTA2z8e6VpGHgjIL\n0Kb0oK0egNUReaMv4YfbwEgnczSnTipoGOMbjrurvloJhkvao8b0LJjRPOc4/Q+3\n5y2QxyNvAgMBAAECggEAB58OubYwWNbV/kj51GO1IDbyFFAHv+zHHCUG3WkejuFI\nXqHhlupoq3zAgzym8dKLpEALF4zWDbH8Cg3zp//IEVkcREX8qfSXRFQQeJCDuaNy\nwTlydjH2Se5pyg8KUiZ6Q43uRjiti3r/HgBLUUkYwgd8rZpP2tlxvV1WNqvYLjh6\ndpNm+V6lIBxhuqpELRkUnJMScc0fbzA0FBM0xqPVxuvlRjGAAfcxwGWX1lvL936c\nlI+53sItXvt82+s6WY8fCN1CLzY6ZkjlO4ynSw8ap0Y2EvYvA4eOowiJ2srPdL8L\nxx2XWdLZx3iTJJ1zc6vM8p9vD3LfcYpAsNJA9m4PwQKBgQDpfOb1C37q1szz5FQ2\nywFqv1AgxG/9xPG6o7aqY0K6di/jPaXxfQ1zkLCrJeR4ElwElUAV6V+aphdui4Lu\nX0Xua6fd6zN161J62CbgJ7rvu5BEjUMM3urAw0qyTNfkHcesoii8Y4DTw0OmhiQO\nPGA7kGvIc6VZ2pPWTk1knGG4QQKBgQDKEobnM03SwQCYkXhnKMrLFULFJ4XJCTEE\nIiRDCXHC/Izk+0GouzGapbb2NVdBlqiy2y6OafRWWgGtnSkpUQaoFlajiFi2shoX\nfdhXj7cJcH+OQuqAM5usPbUyZH7SCdxJ0rF9GkGdI8vGswVveQ9aTibOORRa/cST\nNcP5FZZvrwKBgHClI7/hNfAShXq9E6wDsMFRX1UPsIAb/gtvZHc7wDu5PU1CtsaU\n8GJq0fEgLOOI6AAGCY8Ismkn7HIWuKpMKK7oHWrBSGiBiZ9enRLT2CpEsUuBY3HY\nMiWhkm4HCLkzbNvquAB7ePGxaPf0C30av8q82GMy9/krrNtdl5UMpVCBAoGAGZkL\nOdKH80C7wJf89qR2PA+va6Y8DmF5shpZGZziql6vwnoJsUQ1Xm/Lo5jSOt7I9A9L\n8IJ/j0jLmaClDDTVcQmTZBfrlQkuwPcSJtVvzGRR5EWZyy++cq1GfOG6JwVUwI1O\nKpje4vcb40neUGa3iSsJQ2p7p6Mp+bP/5VfUvMUCgYA7QHExI2NPegOW92ldf5Qh\nwl5rNwdWP5EnhCLSWdYFPOzJ6Kn+lBJ0p31KrM7nsTtMlZqT8ybZGs4PLBRYckZv\nLBOyTq+apySxOk6Yw5pTJbyZSxUAhDhQ31YOAI7ZKAen7oPjsM6RuSSrwPYTwrxi\niyMzi91yi1uKvlb+AdN65A==\n-----END PRIVATE KEY-----\n",
-  "client_email": "firebase-adminsdk-fbsvc@meena-marriage.iam.gserviceaccount.com",
-  "client_id": "115932375497364801074",
-  "auth_uri": "https://accounts.google.com/o/oauth2/auth",
-  "token_uri": "https://oauth2.googleapis.com/token",
-  "auth_provider_x509_cert_url": "https://www.googleapis.com/oauth2/v1/certs",
-  "client_x509_cert_url": "https://www.googleapis.com/robot/v1/metadata/x509/firebase-adminsdk-fbsvc%40meena-marriage.iam.gserviceaccount.com",
-  "universe_domain": "googleapis.com"
-}
+
